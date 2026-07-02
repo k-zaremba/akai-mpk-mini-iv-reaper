@@ -2010,7 +2010,7 @@
     },
     {
       "id": "mpk-bigknob",
-      "name": "Big knob = Last touched param",
+      "name": "Encoder = Last touched param",
       "source": {
         "channel": 0,
         "number": 14,
