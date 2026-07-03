@@ -19,7 +19,7 @@
   "mappings": [
     {
       "id": "mpk-knob-1",
-      "name": "Knob 1 - FX param 1",
+      "name": "Knob 1 - USER FX param 1 (bank 1)",
       "groupId": "grp-knobs",
       "source": {
         "channel": 0,
@@ -45,7 +45,6 @@
         "maxStepFactor": 5
       },
       "target": {
-        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -60,21 +59,19 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        }
+        },
+        "trackGUID": "selected"
       },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": false
-      }
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
     },
     {
-      "id": "mpk-knob-2",
-      "name": "Knob 2 - FX param 2",
+      "id": "mpk-knob-1-b2",
+      "name": "Knob 1 - USER FX param 9 (bank 2)",
       "groupId": "grp-knobs",
       "source": {
         "channel": 0,
-        "number": 25,
+        "number": 24,
         "character": 2,
         "isRegistered": false,
         "is14Bit": false,
@@ -96,11 +93,9 @@
         "maxStepFactor": 5
       },
       "target": {
-        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
-        "paramIndex": 1,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -112,329 +107,16 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        }
-      },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": false
-      }
-    },
-    {
-      "id": "mpk-knob-3",
-      "name": "Knob 3 - FX param 3",
-      "groupId": "grp-knobs",
-      "source": {
-        "channel": 0,
-        "number": 26,
-        "character": 2,
-        "isRegistered": false,
-        "is14Bit": false,
-        "oscArgIndex": 0,
-        "buttonIndex": 0,
-        "buttonDesign": {
-          "background": {
-            "kind": "Color"
-          },
-          "foreground": {
-            "kind": "None"
-          },
-          "static_text": ""
-        }
-      },
-      "mode": {
-        "maxStepSize": 0.05,
-        "minStepFactor": 1,
-        "maxStepFactor": 5
-      },
-      "target": {
-        "trackGUID": "selected",
-        "fxAnchor": "focused",
-        "useSelectionGanging": false,
-        "useTrackGrouping": false,
-        "paramIndex": 2,
-        "seekBehavior": "Immediate",
-        "useProject": true,
-        "moveView": true,
-        "seekPlay": true,
-        "oscArgIndex": 0,
-        "mouseAction": {
-          "kind": "MoveTo",
-          "axis": "X"
         },
-        "takeMappingSnapshot": {
-          "kind": "LastLoaded"
-        }
-      },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": false
-      }
-    },
-    {
-      "id": "mpk-knob-4",
-      "name": "Knob 4 - FX param 4",
-      "groupId": "grp-knobs",
-      "source": {
-        "channel": 0,
-        "number": 27,
-        "character": 2,
-        "isRegistered": false,
-        "is14Bit": false,
-        "oscArgIndex": 0,
-        "buttonIndex": 0,
-        "buttonDesign": {
-          "background": {
-            "kind": "Color"
-          },
-          "foreground": {
-            "kind": "None"
-          },
-          "static_text": ""
-        }
-      },
-      "mode": {
-        "maxStepSize": 0.05,
-        "minStepFactor": 1,
-        "maxStepFactor": 5
-      },
-      "target": {
         "trackGUID": "selected",
-        "fxAnchor": "focused",
-        "useSelectionGanging": false,
-        "useTrackGrouping": false,
-        "paramIndex": 3,
-        "seekBehavior": "Immediate",
-        "useProject": true,
-        "moveView": true,
-        "seekPlay": true,
-        "oscArgIndex": 0,
-        "mouseAction": {
-          "kind": "MoveTo",
-          "axis": "X"
-        },
-        "takeMappingSnapshot": {
-          "kind": "LastLoaded"
-        }
+        "paramIndex": 8
       },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": false
-      }
-    },
-    {
-      "id": "mpk-knob-5",
-      "name": "Knob 5 - FX param 5",
-      "groupId": "grp-knobs",
-      "source": {
-        "channel": 0,
-        "number": 28,
-        "character": 2,
-        "isRegistered": false,
-        "is14Bit": false,
-        "oscArgIndex": 0,
-        "buttonIndex": 0,
-        "buttonDesign": {
-          "background": {
-            "kind": "Color"
-          },
-          "foreground": {
-            "kind": "None"
-          },
-          "static_text": ""
-        }
-      },
-      "mode": {
-        "maxStepSize": 0.05,
-        "minStepFactor": 1,
-        "maxStepFactor": 5
-      },
-      "target": {
-        "trackGUID": "selected",
-        "fxAnchor": "focused",
-        "useSelectionGanging": false,
-        "useTrackGrouping": false,
-        "paramIndex": 4,
-        "seekBehavior": "Immediate",
-        "useProject": true,
-        "moveView": true,
-        "seekPlay": true,
-        "oscArgIndex": 0,
-        "mouseAction": {
-          "kind": "MoveTo",
-          "axis": "X"
-        },
-        "takeMappingSnapshot": {
-          "kind": "LastLoaded"
-        }
-      },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": false
-      }
-    },
-    {
-      "id": "mpk-knob-6",
-      "name": "Knob 6 - FX param 6",
-      "groupId": "grp-knobs",
-      "source": {
-        "channel": 0,
-        "number": 29,
-        "character": 2,
-        "isRegistered": false,
-        "is14Bit": false,
-        "oscArgIndex": 0,
-        "buttonIndex": 0,
-        "buttonDesign": {
-          "background": {
-            "kind": "Color"
-          },
-          "foreground": {
-            "kind": "None"
-          },
-          "static_text": ""
-        }
-      },
-      "mode": {
-        "maxStepSize": 0.05,
-        "minStepFactor": 1,
-        "maxStepFactor": 5
-      },
-      "target": {
-        "trackGUID": "selected",
-        "fxAnchor": "focused",
-        "useSelectionGanging": false,
-        "useTrackGrouping": false,
-        "paramIndex": 5,
-        "seekBehavior": "Immediate",
-        "useProject": true,
-        "moveView": true,
-        "seekPlay": true,
-        "oscArgIndex": 0,
-        "mouseAction": {
-          "kind": "MoveTo",
-          "axis": "X"
-        },
-        "takeMappingSnapshot": {
-          "kind": "LastLoaded"
-        }
-      },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": false
-      }
-    },
-    {
-      "id": "mpk-knob-7",
-      "name": "Knob 7 - FX param 7",
-      "groupId": "grp-knobs",
-      "source": {
-        "channel": 0,
-        "number": 30,
-        "character": 2,
-        "isRegistered": false,
-        "is14Bit": false,
-        "oscArgIndex": 0,
-        "buttonIndex": 0,
-        "buttonDesign": {
-          "background": {
-            "kind": "Color"
-          },
-          "foreground": {
-            "kind": "None"
-          },
-          "static_text": ""
-        }
-      },
-      "mode": {
-        "maxStepSize": 0.05,
-        "minStepFactor": 1,
-        "maxStepFactor": 5
-      },
-      "target": {
-        "trackGUID": "selected",
-        "fxAnchor": "focused",
-        "useSelectionGanging": false,
-        "useTrackGrouping": false,
-        "paramIndex": 6,
-        "seekBehavior": "Immediate",
-        "useProject": true,
-        "moveView": true,
-        "seekPlay": true,
-        "oscArgIndex": 0,
-        "mouseAction": {
-          "kind": "MoveTo",
-          "axis": "X"
-        },
-        "takeMappingSnapshot": {
-          "kind": "LastLoaded"
-        }
-      },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": false
-      }
-    },
-    {
-      "id": "mpk-knob-8",
-      "name": "Knob 8 - FX param 8",
-      "groupId": "grp-knobs",
-      "source": {
-        "channel": 0,
-        "number": 31,
-        "character": 2,
-        "isRegistered": false,
-        "is14Bit": false,
-        "oscArgIndex": 0,
-        "buttonIndex": 0,
-        "buttonDesign": {
-          "background": {
-            "kind": "Color"
-          },
-          "foreground": {
-            "kind": "None"
-          },
-          "static_text": ""
-        }
-      },
-      "mode": {
-        "maxStepSize": 0.05,
-        "minStepFactor": 1,
-        "maxStepFactor": 5
-      },
-      "target": {
-        "trackGUID": "selected",
-        "fxAnchor": "focused",
-        "useSelectionGanging": false,
-        "useTrackGrouping": false,
-        "paramIndex": 7,
-        "seekBehavior": "Immediate",
-        "useProject": true,
-        "moveView": true,
-        "seekPlay": true,
-        "oscArgIndex": 0,
-        "mouseAction": {
-          "kind": "MoveTo",
-          "axis": "X"
-        },
-        "takeMappingSnapshot": {
-          "kind": "LastLoaded"
-        }
-      },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": false
-      }
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
     },
     {
       "id": "mpk-knob-1-shift",
-      "name": "SHIFT + Knob 1 = Volume track 1",
+      "name": "SHIFT + Knob 1 = USER Volume track 1",
       "groupId": "grp-knobs",
       "source": {
         "channel": 0,
@@ -460,8 +142,6 @@
         "maxStepFactor": 5
       },
       "target": {
-        "type": 2,
-        "trackIndex": 0,
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -476,17 +156,16 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        }
+        },
+        "type": 2,
+        "trackIndex": 0
       },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": true
-      }
+      "activationType": "expression",
+      "eelCondition": "p(0) == 1 && p(1) == 1"
     },
     {
-      "id": "mpk-knob-2-shift",
-      "name": "SHIFT + Knob 2 = Volume track 2",
+      "id": "mpk-knob-2",
+      "name": "Knob 2 - USER FX param 2 (bank 1)",
       "groupId": "grp-knobs",
       "source": {
         "channel": 0,
@@ -512,8 +191,104 @@
         "maxStepFactor": 5
       },
       "target": {
-        "type": 2,
-        "trackIndex": 1,
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 1
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
+    },
+    {
+      "id": "mpk-knob-2-b2",
+      "name": "Knob 2 - USER FX param 10 (bank 2)",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 25,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 9
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
+    },
+    {
+      "id": "mpk-knob-2-shift",
+      "name": "SHIFT + Knob 2 = USER Volume track 2",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 25,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -528,17 +303,16 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        }
+        },
+        "type": 2,
+        "trackIndex": 1
       },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": true
-      }
+      "activationType": "expression",
+      "eelCondition": "p(0) == 1 && p(1) == 1"
     },
     {
-      "id": "mpk-knob-3-shift",
-      "name": "SHIFT + Knob 3 = Volume track 3",
+      "id": "mpk-knob-3",
+      "name": "Knob 3 - USER FX param 3 (bank 1)",
       "groupId": "grp-knobs",
       "source": {
         "channel": 0,
@@ -564,8 +338,104 @@
         "maxStepFactor": 5
       },
       "target": {
-        "type": 2,
-        "trackIndex": 2,
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 2
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
+    },
+    {
+      "id": "mpk-knob-3-b2",
+      "name": "Knob 3 - USER FX param 11 (bank 2)",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 26,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 10
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
+    },
+    {
+      "id": "mpk-knob-3-shift",
+      "name": "SHIFT + Knob 3 = USER Volume track 3",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 26,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -580,17 +450,16 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        }
+        },
+        "type": 2,
+        "trackIndex": 2
       },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": true
-      }
+      "activationType": "expression",
+      "eelCondition": "p(0) == 1 && p(1) == 1"
     },
     {
-      "id": "mpk-knob-4-shift",
-      "name": "SHIFT + Knob 4 = Volume track 4",
+      "id": "mpk-knob-4",
+      "name": "Knob 4 - USER FX param 4 (bank 1)",
       "groupId": "grp-knobs",
       "source": {
         "channel": 0,
@@ -616,8 +485,104 @@
         "maxStepFactor": 5
       },
       "target": {
-        "type": 2,
-        "trackIndex": 3,
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 3
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
+    },
+    {
+      "id": "mpk-knob-4-b2",
+      "name": "Knob 4 - USER FX param 12 (bank 2)",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 27,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 11
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
+    },
+    {
+      "id": "mpk-knob-4-shift",
+      "name": "SHIFT + Knob 4 = USER Volume track 4",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 27,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -632,17 +597,16 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        }
+        },
+        "type": 2,
+        "trackIndex": 3
       },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": true
-      }
+      "activationType": "expression",
+      "eelCondition": "p(0) == 1 && p(1) == 1"
     },
     {
-      "id": "mpk-knob-5-shift",
-      "name": "SHIFT + Knob 5 = Volume track 5",
+      "id": "mpk-knob-5",
+      "name": "Knob 5 - USER FX param 5 (bank 1)",
       "groupId": "grp-knobs",
       "source": {
         "channel": 0,
@@ -668,8 +632,104 @@
         "maxStepFactor": 5
       },
       "target": {
-        "type": 2,
-        "trackIndex": 4,
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 4
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
+    },
+    {
+      "id": "mpk-knob-5-b2",
+      "name": "Knob 5 - USER FX param 13 (bank 2)",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 28,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 12
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
+    },
+    {
+      "id": "mpk-knob-5-shift",
+      "name": "SHIFT + Knob 5 = USER Volume track 5",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 28,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -684,17 +744,16 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        }
+        },
+        "type": 2,
+        "trackIndex": 4
       },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": true
-      }
+      "activationType": "expression",
+      "eelCondition": "p(0) == 1 && p(1) == 1"
     },
     {
-      "id": "mpk-knob-6-shift",
-      "name": "SHIFT + Knob 6 = Volume track 6",
+      "id": "mpk-knob-6",
+      "name": "Knob 6 - USER FX param 6 (bank 1)",
       "groupId": "grp-knobs",
       "source": {
         "channel": 0,
@@ -720,8 +779,104 @@
         "maxStepFactor": 5
       },
       "target": {
-        "type": 2,
-        "trackIndex": 5,
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 5
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
+    },
+    {
+      "id": "mpk-knob-6-b2",
+      "name": "Knob 6 - USER FX param 14 (bank 2)",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 29,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 13
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
+    },
+    {
+      "id": "mpk-knob-6-shift",
+      "name": "SHIFT + Knob 6 = USER Volume track 6",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 29,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -736,17 +891,16 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        }
+        },
+        "type": 2,
+        "trackIndex": 5
       },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": true
-      }
+      "activationType": "expression",
+      "eelCondition": "p(0) == 1 && p(1) == 1"
     },
     {
-      "id": "mpk-knob-7-shift",
-      "name": "SHIFT + Knob 7 = Volume track 7",
+      "id": "mpk-knob-7",
+      "name": "Knob 7 - USER FX param 7 (bank 1)",
       "groupId": "grp-knobs",
       "source": {
         "channel": 0,
@@ -772,8 +926,104 @@
         "maxStepFactor": 5
       },
       "target": {
-        "type": 2,
-        "trackIndex": 6,
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 6
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
+    },
+    {
+      "id": "mpk-knob-7-b2",
+      "name": "Knob 7 - USER FX param 15 (bank 2)",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 30,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 14
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
+    },
+    {
+      "id": "mpk-knob-7-shift",
+      "name": "SHIFT + Knob 7 = USER Volume track 7",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 30,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -788,17 +1038,16 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        }
+        },
+        "type": 2,
+        "trackIndex": 6
       },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": true
-      }
+      "activationType": "expression",
+      "eelCondition": "p(0) == 1 && p(1) == 1"
     },
     {
-      "id": "mpk-knob-8-shift",
-      "name": "SHIFT + Knob 8 = Volume track 8",
+      "id": "mpk-knob-8",
+      "name": "Knob 8 - USER FX param 8 (bank 1)",
       "groupId": "grp-knobs",
       "source": {
         "channel": 0,
@@ -824,8 +1073,104 @@
         "maxStepFactor": 5
       },
       "target": {
-        "type": 2,
-        "trackIndex": 7,
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 7
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
+    },
+    {
+      "id": "mpk-knob-8-b2",
+      "name": "Knob 8 - USER FX param 16 (bank 2)",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 31,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
+        "fxAnchor": "focused",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        },
+        "trackGUID": "selected",
+        "paramIndex": 15
+      },
+      "activationType": "expression",
+      "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
+    },
+    {
+      "id": "mpk-knob-8-shift",
+      "name": "SHIFT + Knob 8 = USER Volume track 8",
+      "groupId": "grp-knobs",
+      "source": {
+        "channel": 0,
+        "number": 31,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -840,13 +1185,12 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        }
+        },
+        "type": 2,
+        "trackIndex": 7
       },
-      "activationType": "modifiers",
-      "modifierCondition1": {
-        "paramIndex": 0,
-        "isOn": true
-      }
+      "activationType": "expression",
+      "eelCondition": "p(0) == 1 && p(1) == 1"
     },
     {
       "id": "mpk-bigknob",
@@ -876,6 +1220,7 @@
         "maxStepFactor": 5
       },
       "target": {
+        "type": 20,
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -891,7 +1236,6 @@
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
         },
-        "type": 20,
         "includedTargets": [
           "TrackPan",
           "FxParameterValue"
@@ -932,6 +1276,8 @@
         "maxStepFactor": 5
       },
       "target": {
+        "type": 28,
+        "trackGUID": "selected",
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -939,6 +1285,7 @@
         "useProject": true,
         "moveView": true,
         "seekPlay": true,
+        "fxDisplayType": "chain",
         "oscArgIndex": 0,
         "mouseAction": {
           "kind": "MoveTo",
@@ -947,9 +1294,6 @@
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
         },
-        "type": 28,
-        "trackGUID": "selected",
-        "fxDisplayType": "chain",
         "touchCause": "Reaper"
       },
       "activationType": "modifiers",
@@ -1004,6 +1348,11 @@
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
         }
+      },
+      "activationType": "modifiers",
+      "modifierCondition1": {
+        "paramIndex": 0,
+        "isOn": false
       }
     },
     {
@@ -1052,6 +1401,11 @@
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
         }
+      },
+      "activationType": "modifiers",
+      "modifierCondition1": {
+        "paramIndex": 0,
+        "isOn": false
       }
     },
     {
@@ -1148,9 +1502,171 @@
           "kind": "LastLoaded"
         }
       }
+    },
+    {
+      "id": "DI3dpW4xYAlMqDShHAKfF",
+      "name": "MPK IV active preset",
+      "groupId": "grp-modifiers",
+      "source": {
+        "type": 10,
+        "isRegistered": false,
+        "is14Bit": false,
+        "rawMidiPattern": "F0 47 00 5D 2D 00 01 [000000a0] F7",
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
+        "type": 63,
+        "fxAnchor": "id",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "paramIndex": 1,
+        "soloBehavior": 1,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        }
+      }
+    },
+    {
+      "id": "mpk-minus-shift",
+      "name": "SHIFT + Minus = Bank 1",
+      "groupId": "grp-nav",
+      "source": {
+        "channel": 0,
+        "number": 80,
+        "character": 1,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "type": 1,
+        "minStepSize": 1.0,
+        "maxStepSize": 1.0,
+        "minStepFactor": 1,
+        "maxStepFactor": 1,
+        "reverseIsEnabled": true
+      },
+      "target": {
+        "type": 63,
+        "fxAnchor": "id",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "paramIndex": 2,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        }
+      },
+      "activationType": "modifiers",
+      "modifierCondition1": {
+        "paramIndex": 0,
+        "isOn": true
+      }
+    },
+    {
+      "id": "mpk-plus-shift",
+      "name": "SHIFT + Plus = Bank 2",
+      "groupId": "grp-nav",
+      "source": {
+        "channel": 0,
+        "number": 81,
+        "character": 1,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "type": 1,
+        "minStepSize": 1.0,
+        "maxStepSize": 1.0,
+        "minStepFactor": 1,
+        "maxStepFactor": 1
+      },
+      "target": {
+        "type": 63,
+        "fxAnchor": "id",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "paramIndex": 2,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        }
+      },
+      "activationType": "modifiers",
+      "modifierCondition1": {
+        "paramIndex": 0,
+        "isOn": true
+      }
     }
   ],
   "parameters": {
+    "2": {
+      "name": "BANK"
+    },
+    "1": {
+      "name": "USER1-PRST"
+    },
     "0": {
       "name": "SHIFT"
     }
