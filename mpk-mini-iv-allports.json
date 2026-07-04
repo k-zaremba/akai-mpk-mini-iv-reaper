@@ -1,6 +1,6 @@
 {
   "version": "2.18.2",
-  "name": "MPK mini IV \u2014 All ports (Knobs/Nav)",
+  "name": "MPK mini IV — All ports (Knobs/Nav)",
   "defaultGroup": {},
   "groups": [
     {
@@ -45,6 +45,7 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -59,8 +60,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected"
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
@@ -93,9 +93,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 8,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -107,9 +109,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 8
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
@@ -142,6 +142,8 @@
         "maxStepFactor": 5
       },
       "target": {
+        "type": 2,
+        "trackIndex": 0,
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -156,9 +158,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "type": 2,
-        "trackIndex": 0
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 1 && p(1) == 1"
@@ -191,9 +191,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 1,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -205,9 +207,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 1
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
@@ -240,9 +240,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 9,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -254,9 +256,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 9
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
@@ -289,6 +289,8 @@
         "maxStepFactor": 5
       },
       "target": {
+        "type": 2,
+        "trackIndex": 1,
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -303,9 +305,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "type": 2,
-        "trackIndex": 1
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 1 && p(1) == 1"
@@ -338,9 +338,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 2,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -352,9 +354,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 2
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
@@ -387,9 +387,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 10,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -401,9 +403,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 10
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
@@ -436,6 +436,8 @@
         "maxStepFactor": 5
       },
       "target": {
+        "type": 2,
+        "trackIndex": 2,
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -450,9 +452,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "type": 2,
-        "trackIndex": 2
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 1 && p(1) == 1"
@@ -485,9 +485,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 3,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -499,9 +501,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 3
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
@@ -534,9 +534,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 11,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -548,9 +550,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 11
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
@@ -583,6 +583,8 @@
         "maxStepFactor": 5
       },
       "target": {
+        "type": 2,
+        "trackIndex": 3,
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -597,9 +599,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "type": 2,
-        "trackIndex": 3
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 1 && p(1) == 1"
@@ -632,9 +632,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 4,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -646,9 +648,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 4
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
@@ -681,9 +681,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 12,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -695,9 +697,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 12
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
@@ -730,6 +730,8 @@
         "maxStepFactor": 5
       },
       "target": {
+        "type": 2,
+        "trackIndex": 4,
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -744,9 +746,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "type": 2,
-        "trackIndex": 4
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 1 && p(1) == 1"
@@ -779,9 +779,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 5,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -793,9 +795,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 5
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
@@ -828,9 +828,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 13,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -842,9 +844,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 13
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
@@ -877,6 +877,8 @@
         "maxStepFactor": 5
       },
       "target": {
+        "type": 2,
+        "trackIndex": 5,
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -891,9 +893,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "type": 2,
-        "trackIndex": 5
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 1 && p(1) == 1"
@@ -926,9 +926,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 6,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -940,9 +942,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 6
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
@@ -975,9 +975,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 14,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -989,9 +991,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 14
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
@@ -1024,6 +1024,8 @@
         "maxStepFactor": 5
       },
       "target": {
+        "type": 2,
+        "trackIndex": 6,
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -1038,9 +1040,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "type": 2,
-        "trackIndex": 6
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 1 && p(1) == 1"
@@ -1073,9 +1073,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 7,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -1087,9 +1089,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 7
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) < 0.5"
@@ -1122,9 +1122,11 @@
         "maxStepFactor": 5
       },
       "target": {
+        "trackGUID": "selected",
         "fxAnchor": "focused",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
+        "paramIndex": 15,
         "seekBehavior": "Immediate",
         "useProject": true,
         "moveView": true,
@@ -1136,9 +1138,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "trackGUID": "selected",
-        "paramIndex": 15
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 0 && p(1) == 1 && p(2) > 0.5"
@@ -1171,6 +1171,8 @@
         "maxStepFactor": 5
       },
       "target": {
+        "type": 2,
+        "trackIndex": 7,
         "fxAnchor": "id",
         "useSelectionGanging": false,
         "useTrackGrouping": false,
@@ -1185,9 +1187,7 @@
         },
         "takeMappingSnapshot": {
           "kind": "LastLoaded"
-        },
-        "type": 2,
-        "trackIndex": 7
+        }
       },
       "activationType": "expression",
       "eelCondition": "p(0) == 1 && p(1) == 1"
@@ -1215,6 +1215,7 @@
         }
       },
       "mode": {
+        "minStepSize": 0.05,
         "maxStepSize": 0.05,
         "minStepFactor": 1,
         "maxStepFactor": 5
@@ -1238,7 +1239,8 @@
         },
         "includedTargets": [
           "TrackPan",
-          "FxParameterValue"
+          "FxParameterValue",
+          "TrackVolume"
         ],
         "touchCause": "Reaper"
       },
