@@ -1238,15 +1238,19 @@
           "kind": "LastLoaded"
         },
         "includedTargets": [
+          "TrackVolume",
           "TrackPan",
-          "FxParameterValue",
-          "TrackVolume"
+          "FxParameterValue"
         ],
         "touchCause": "Reaper"
       },
       "activationType": "modifiers",
       "modifierCondition1": {
         "paramIndex": 0,
+        "isOn": false
+      },
+      "modifierCondition2": {
+        "paramIndex": 3,
         "isOn": false
       }
     },
@@ -1302,6 +1306,242 @@
       "modifierCondition1": {
         "paramIndex": 0,
         "isOn": true
+      },
+      "modifierCondition2": {
+        "paramIndex": 3,
+        "isOn": false
+      }
+    },
+    {
+      "id": "rSZREid0r4v9o_OEAKHSC",
+      "name": "ENCDR PRESS + ENCODER = Move cursor right by grid",
+      "groupId": "grp-nav",
+      "source": {
+        "channel": 0,
+        "number": 14,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 1,
+        "encoderUsage": "increment-only"
+      },
+      "target": {
+        "type": 0,
+        "commandName": "43615",
+        "trackGUID": "selected",
+        "fxAnchor": "id",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        }
+      },
+      "activationType": "modifiers",
+      "modifierCondition1": {
+        "paramIndex": 0,
+        "isOn": false
+      },
+      "modifierCondition2": {
+        "paramIndex": 3,
+        "isOn": true
+      }
+    },
+    {
+      "id": "MRv3jBR7INALomcb1OCEN",
+      "name": "SHIFT + ENCDR PRESS + ENCODER = Move cursor right by grid and select",
+      "groupId": "grp-nav",
+      "source": {
+        "channel": 0,
+        "number": 14,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 1,
+        "encoderUsage": "increment-only"
+      },
+      "target": {
+        "type": 0,
+        "commandName": "40319",
+        "trackGUID": "selected",
+        "fxAnchor": "id",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        }
+      },
+      "activationType": "modifiers",
+      "modifierCondition1": {
+        "paramIndex": 0,
+        "isOn": true
+      },
+      "modifierCondition2": {
+        "paramIndex": 3,
+        "isOn": true
+      }
+    },
+    {
+      "id": "m_RXSEqWxuTBFFnNGeTrd",
+      "name": "ENCDR PRESS + ENCODER = Move cursor left by grid",
+      "groupId": "grp-nav",
+      "source": {
+        "channel": 0,
+        "number": 14,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 1,
+        "encoderUsage": "decrement-only"
+      },
+      "target": {
+        "type": 0,
+        "commandName": "43614",
+        "trackGUID": "selected",
+        "fxAnchor": "id",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        }
+      },
+      "activationType": "modifiers",
+      "modifierCondition1": {
+        "paramIndex": 0,
+        "isOn": false
+      },
+      "modifierCondition2": {
+        "paramIndex": 3,
+        "isOn": true
+      }
+    },
+    {
+      "id": "Gz0_yAt61UAGWOCtUMwB-",
+      "name": "SHIFT + ENCDR PRESS + ENCODER = Move cursor left to edge of item",
+      "groupId": "grp-nav",
+      "source": {
+        "channel": 0,
+        "number": 14,
+        "character": 2,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 1,
+        "encoderUsage": "decrement-only"
+      },
+      "target": {
+        "type": 0,
+        "commandName": "40318",
+        "trackGUID": "selected",
+        "fxAnchor": "id",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        }
+      },
+      "activationType": "modifiers",
+      "modifierCondition1": {
+        "paramIndex": 0,
+        "isOn": true
+      },
+      "modifierCondition2": {
+        "paramIndex": 3,
+        "isOn": true
       }
     },
     {
@@ -1355,6 +1595,67 @@
       "modifierCondition1": {
         "paramIndex": 0,
         "isOn": false
+      },
+      "modifierCondition2": {
+        "paramIndex": 3,
+        "isOn": false
+      }
+    },
+    {
+      "id": "EP2ZzbHLL4d41NDK42Qq-",
+      "name": "ENCDR PRESS + Minus = Start time selection",
+      "groupId": "grp-nav",
+      "source": {
+        "channel": 0,
+        "number": 80,
+        "character": 1,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
+        "type": 0,
+        "commandName": "40625",
+        "invocationType": 0,
+        "fxAnchor": "id",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        }
+      },
+      "activationType": "modifiers",
+      "modifierCondition1": {
+        "paramIndex": 0,
+        "isOn": false
+      },
+      "modifierCondition2": {
+        "paramIndex": 3,
+        "isOn": true
       }
     },
     {
@@ -1408,6 +1709,67 @@
       "modifierCondition1": {
         "paramIndex": 0,
         "isOn": false
+      },
+      "modifierCondition2": {
+        "paramIndex": 3,
+        "isOn": false
+      }
+    },
+    {
+      "id": "xgkpNBs0x0noggSO_OBmk",
+      "name": "ENCDR PRESS + Plus = End time selection",
+      "groupId": "grp-nav",
+      "source": {
+        "channel": 0,
+        "number": 81,
+        "character": 1,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
+        "type": 0,
+        "commandName": "40626",
+        "invocationType": 0,
+        "fxAnchor": "id",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        }
+      },
+      "activationType": "modifiers",
+      "modifierCondition1": {
+        "paramIndex": 0,
+        "isOn": false
+      },
+      "modifierCondition2": {
+        "paramIndex": 3,
+        "isOn": true
       }
     },
     {
@@ -1660,6 +2022,53 @@
         "paramIndex": 0,
         "isOn": true
       }
+    },
+    {
+      "id": "yuDHtxBJaCWGbJmx-Qe-m",
+      "name": "ENCDR PRESS modifier",
+      "groupId": "grp-modifiers",
+      "source": {
+        "channel": 0,
+        "number": 13,
+        "character": 1,
+        "isRegistered": false,
+        "is14Bit": false,
+        "oscArgIndex": 0,
+        "buttonIndex": 0,
+        "buttonDesign": {
+          "background": {
+            "kind": "Color"
+          },
+          "foreground": {
+            "kind": "None"
+          },
+          "static_text": ""
+        }
+      },
+      "mode": {
+        "maxStepSize": 0.05,
+        "minStepFactor": 1,
+        "maxStepFactor": 5
+      },
+      "target": {
+        "type": 63,
+        "fxAnchor": "id",
+        "useSelectionGanging": false,
+        "useTrackGrouping": false,
+        "paramIndex": 3,
+        "seekBehavior": "Immediate",
+        "useProject": true,
+        "moveView": true,
+        "seekPlay": true,
+        "oscArgIndex": 0,
+        "mouseAction": {
+          "kind": "MoveTo",
+          "axis": "X"
+        },
+        "takeMappingSnapshot": {
+          "kind": "LastLoaded"
+        }
+      }
     }
   ],
   "parameters": {
@@ -1671,6 +2080,9 @@
     },
     "0": {
       "name": "SHIFT"
+    },
+    "3": {
+      "name": "ENCDR PRESS"
     }
   }
 }

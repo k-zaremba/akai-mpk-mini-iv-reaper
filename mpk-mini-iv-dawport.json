@@ -2538,6 +2538,9 @@
     },
     "0": {
       "name": "SHIFT"
+    },
+    "3": {
+      "name": "ENCDR PRESS"
     }
   }
 }
